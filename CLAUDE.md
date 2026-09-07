@@ -44,9 +44,10 @@ Vendidos em kits sortidos de 5, 8 e 12 unidades.
   o card em qualquer posição (ex: no lugar de um "Em breve") sem
   precisar reordenar o grid inteiro.
 - Fotos dos bichos: fundo branco, quadrado, 800x800, .webp.
-- Pendências conhecidas: cards "Em breve" aguardando fotos (fotos em
-  produção); ao fotografar um bicho de fundo claro (ex: branco), usar
-  fundo colorido na hora de fotografar para o recorte funcionar.
+- Status em set/2026: os 24 bichos têm foto publicada, nenhum card
+  "Em breve" restante. Ao fotografar um bicho de fundo claro (ex:
+  branco), usar fundo colorido na hora de fotografar para o recorte
+  funcionar.
 
 ## Convenções de trabalho
 - Manter HTML/CSS puro. Não introduzir build, npm, framework ou libs.
