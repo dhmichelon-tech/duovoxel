@@ -37,13 +37,16 @@ Vendidos em kits sortidos de 5, 8 e 12 unidades.
 - Imagens em .webp, otimizadas e leves (site inteiro < 300 KB)
 
 ## Grid: ordem e conteúdo dos bichos
-- Ordem por cor persuasiva: cores quentes primeiro (laranja, vermelho,
-  rosa, amarelo), depois frias (azul, verde), depois neutras (marrom,
-  cinza). Ao adicionar bichos novos, manter essa lógica.
+- Ordem aleatória: a ordem dos 24 cards (bichos + "Em breve") foi
+  sorteada uma única vez (set/2026) e os números Nº 01-24 seguem essa
+  posição no grid — não é mais ordenação por cor. A ordem fica
+  estática no HTML a partir daí: ao adicionar um bicho novo, inserir
+  o card em qualquer posição (ex: no lugar de um "Em breve") sem
+  precisar reordenar o grid inteiro.
 - Fotos dos bichos: fundo branco, quadrado, 800x800, .webp.
-- Pendências conhecidas: 6 bichos ainda como "mistério" (fotos em
-  produção), incluindo o panda (a foto anterior não recortava por ser
-  branco sobre fundo claro — refotografar sobre fundo colorido).
+- Pendências conhecidas: cards "Em breve" aguardando fotos (fotos em
+  produção); ao fotografar um bicho de fundo claro (ex: branco), usar
+  fundo colorido na hora de fotografar para o recorte funcionar.
 
 ## Convenções de trabalho
 - Manter HTML/CSS puro. Não introduzir build, npm, framework ou libs.
