@@ -22,11 +22,16 @@ Vendidos em kits sortidos de 5, 8 e 12 unidades.
 - Hero: fundo ilustrado (img/duozoo-fundo.webp, cor creme #FBE9D3),
   logo DuoVoxel, wordmark DuoZoo, tagline, badge "Colecione!" que é um
   link âncora para a seção de kits (#kits).
-- Grid da coleção: 24 cards. 18 têm foto real do animal; 6 são cards
-  "mistério" (classe .misterio, placeholder "?") aguardando fotos.
+- Grid da coleção: 24 cards, todos com foto real do animal (coleção
+  completa, sem cards "mistério" pendentes).
 - Seção de kits (#kits): 3 opções — 5, 8 e 12 unidades. Os botões
-  "Colecione" ainda apontam para href="#" (trocar pelos links reais de
-  compra na Nuvemshop/Mercado Livre/Shopee quando existirem).
+  "Colecione" apontam para o produto DuoZoo na Nuvemshop com a variação
+  certa pré-selecionada via ?variant=<id>:
+    5 unidades  -> ?variant=1591945866
+    8 unidades  -> ?variant=1591945867
+    12 unidades -> ?variant=1591945868
+  (IDs de variação da Nuvemshop; se o produto for recriado na loja, os
+  IDs mudam e os links precisam ser atualizados).
 - Rodapé: assinatura DuoVoxel.
 
 ## Identidade visual
