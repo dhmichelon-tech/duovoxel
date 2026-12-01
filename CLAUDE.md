@@ -1,7 +1,7 @@
 # DuoZoo — site da coleção
 
 Site estático (HTML/CSS puro, sem build/framework/dependências) da coleção
-DuoZoo: 33 mini animais colecionáveis impressos em 3D pela DuoVoxel.
+DuoZoo: 32 mini animais colecionáveis impressos em 3D pela DuoVoxel.
 Vendidos em kits sortidos de 5, 8 e 12 unidades.
 
 ## Hospedagem e deploy
@@ -22,7 +22,7 @@ Vendidos em kits sortidos de 5, 8 e 12 unidades.
 - Hero: fundo ilustrado (img/duozoo-fundo.webp, cor creme #FBE9D3),
   logo DuoVoxel, wordmark DuoZoo, tagline e selo "Colecione!" (só
   visual, sem link).
-- Grid da coleção: 33 cards, todos com foto real do animal (coleção
+- Grid da coleção: 32 cards, todos com foto real do animal (coleção
   completa, sem cards "mistério" pendentes).
 - Rodapé: assinatura DuoVoxel, com link para o Instagram
   (instagram.com/duovoxel).
@@ -52,13 +52,14 @@ Vendidos em kits sortidos de 5, 8 e 12 unidades.
   precisar reordenar o grid inteiro.
 - Dez/2026: entraram 9 bichos novos (cavalo, pinguim, dinossauro,
   narval, tigre, galinha, aranha, abelha, águia), adicionados ao fim
-  do grid como Nº 25-33 (ordem sorteada entre eles) para não mudar a
-  numeração dos 24 originais.
+  do grid (ordem sorteada entre eles) para não mudar a numeração dos
+  24 originais. Em seguida o gambá saiu da coleção: a águia ocupou o
+  lugar dele (Nº 19) e o grid ficou Nº 01-32.
 - Fotos novas chegam ~1280x1280 com o bicho pequeno no centro: recortar
   pelo contorno do bicho (margem ~4%) antes de reduzir para 800x800,
   para ficar no mesmo enquadramento das demais.
 - Fotos dos bichos: fundo branco, quadrado, 800x800, .webp.
-- Status em dez/2026: os 33 bichos têm foto publicada, nenhum card
+- Status em dez/2026: os 32 bichos têm foto publicada, nenhum card
   "Em breve" restante. Ao fotografar um bicho de fundo claro (ex:
   branco), usar fundo colorido na hora de fotografar para o recorte
   funcionar.
