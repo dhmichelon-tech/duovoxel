@@ -1,7 +1,7 @@
 # DuoZoo — site da coleção
 
 Site estático (HTML/CSS puro, sem build/framework/dependências) da coleção
-DuoZoo: 24 mini animais colecionáveis impressos em 3D pela DuoVoxel.
+DuoZoo: 33 mini animais colecionáveis impressos em 3D pela DuoVoxel.
 Vendidos em kits sortidos de 5, 8 e 12 unidades.
 
 ## Hospedagem e deploy
@@ -20,19 +20,21 @@ Vendidos em kits sortidos de 5, 8 e 12 unidades.
 
 ## Estrutura da página (index.html — arquivo único)
 - Hero: fundo ilustrado (img/duozoo-fundo.webp, cor creme #FBE9D3),
-  logo DuoVoxel, wordmark DuoZoo, tagline, badge "Colecione!" que é um
-  link âncora para a seção de kits (#kits).
-- Grid da coleção: 24 cards, todos com foto real do animal (coleção
+  logo DuoVoxel, wordmark DuoZoo, tagline e selo "Colecione!" (só
+  visual, sem link).
+- Grid da coleção: 33 cards, todos com foto real do animal (coleção
   completa, sem cards "mistério" pendentes).
-- Seção de kits (#kits): 3 opções — 5, 8 e 12 unidades. Os botões
-  "Colecione" apontam para o produto DuoZoo na Nuvemshop com a variação
-  certa pré-selecionada via ?variant=<id>:
+- Rodapé: assinatura DuoVoxel, com link para o Instagram
+  (instagram.com/duovoxel).
+- Sem seção de compra: a seção de kits (#kits) foi removida em set/2026
+  ("versão sem colecione"). Se voltar, os kits eram 5, 8 e 12 unidades,
+  com botões apontando para o produto DuoZoo na Nuvemshop
+  (https://www.duovoxel.com.br/produtos/duozoo/) com a variação
+  pré-selecionada via ?variant=<id>:
     5 unidades  -> ?variant=1591945866
     8 unidades  -> ?variant=1591945867
     12 unidades -> ?variant=1591945868
-  (IDs de variação da Nuvemshop; se o produto for recriado na loja, os
-  IDs mudam e os links precisam ser atualizados).
-- Rodapé: assinatura DuoVoxel.
+  (se o produto for recriado na loja, os IDs mudam).
 
 ## Identidade visual
 - Fonte: Baloo 2 (Google Fonts)
@@ -48,8 +50,15 @@ Vendidos em kits sortidos de 5, 8 e 12 unidades.
   estática no HTML a partir daí: ao adicionar um bicho novo, inserir
   o card em qualquer posição (ex: no lugar de um "Em breve") sem
   precisar reordenar o grid inteiro.
+- Dez/2026: entraram 9 bichos novos (cavalo, pinguim, dinossauro,
+  narval, tigre, galinha, aranha, abelha, águia), adicionados ao fim
+  do grid como Nº 25-33 (ordem sorteada entre eles) para não mudar a
+  numeração dos 24 originais.
+- Fotos novas chegam ~1280x1280 com o bicho pequeno no centro: recortar
+  pelo contorno do bicho (margem ~4%) antes de reduzir para 800x800,
+  para ficar no mesmo enquadramento das demais.
 - Fotos dos bichos: fundo branco, quadrado, 800x800, .webp.
-- Status em set/2026: os 24 bichos têm foto publicada, nenhum card
+- Status em dez/2026: os 33 bichos têm foto publicada, nenhum card
   "Em breve" restante. Ao fotografar um bicho de fundo claro (ex:
   branco), usar fundo colorido na hora de fotografar para o recorte
   funcionar.
@@ -57,6 +66,9 @@ Vendidos em kits sortidos de 5, 8 e 12 unidades.
 ## Convenções de trabalho
 - Manter HTML/CSS puro. Não introduzir build, npm, framework ou libs.
 - Não usar localStorage/sessionStorage.
+- Material de trabalho (banners, capas de produto etc.) fica em
+  "Claude outputs/", que está no .gitignore: não vai ao repositório nem
+  ao site público.
 - Formatação mínima e responsiva (o site é acessado majoritariamente por
   celular, via QR code impresso na embalagem do produto).
 - Antes de qualquer commit que vá ao ar, revisar comigo — cada push
